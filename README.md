@@ -1,4 +1,4 @@
-## <img src="https://raw.githubusercontent.com/korzhy/VideoWall-Releases/main/images/cliptrellis.png" width="32" height="32" alt=""> ClipTrellis
+## <img src="https://raw.githubusercontent.com/korzhy/VideoWall-Releases/main/images/cliptrellis.png" width="32" height="32" alt="" align="middle"> ClipTrellis
 
 Browse and organize videos in folders on Windows. Preview clips in a grid and pick the ones you want to use in your edit.
 
@@ -9,18 +9,18 @@ Windows x64 · .NET included / .NET включён
 
 [English guide](https://github.com/korzhy/VideoWall-Releases#get-started) · [Инструкция на русском](https://github.com/korzhy/VideoWall-Releases/blob/main/README.ru.md)
 
-## <img src="https://raw.githubusercontent.com/korzhy/agent-relay-downloads/main/images/agent-relay.png" width="32" height="32" alt=""> Agent Relay
+## <img src="https://raw.githubusercontent.com/korzhy/agent-relay-downloads/main/images/agent-relay.png" width="32" height="32" alt="" align="middle"> Agent Relay
 
-Keep working in Codex while Gemini handles a separate task. Agent Relay runs Hydrogen or Flash, shows progress, and keeps the report for Codex to review.
+Local Windows companion for Codex: delegates bounded tasks to Gemini (`agy`) in the background, rotates Google accounts automatically by quota, and connects live Codex and Antigravity Desktop chats directly.
 
-Продолжайте работу в Codex, пока Gemini выполняет отдельную задачу. Agent Relay запускает Hydrogen или Flash, показывает ход работы и сохраняет отчёт для проверки в Codex.
+Локальный помощник для Codex в Windows: поручает отдельные задачи Gemini (`agy`) в фоне, автоматически переключает аккаунты Google по квоте и напрямую связывает открытые чаты Codex и Antigravity Desktop.
 
 **[Download for Windows / Скачать для Windows](https://github.com/korzhy/agent-relay-downloads/releases/latest/download/AgentRelaySetup-x64.exe)**  
-Windows 10/11 x64 · .NET included / .NET в комплекте
+Windows 10/11 x64 · .NET included / .NET в комплекте · 8 languages / 8 языков
 
-[Project / О проекте](https://github.com/korzhy/agent-relay-downloads) · [English guide](https://github.com/korzhy/agent-relay-downloads/blob/main/docs/guide.md) · [Руководство на русском](https://github.com/korzhy/agent-relay-downloads/blob/main/docs/guide.ru.md)
+[Overview (EN)](https://github.com/korzhy/agent-relay-downloads) · [Обзор (RU)](https://github.com/korzhy/agent-relay-downloads/blob/main/README.ru.md) · [Guide (EN)](https://github.com/korzhy/agent-relay-downloads/blob/main/docs/guide.md) · [Руководство (RU)](https://github.com/korzhy/agent-relay-downloads/blob/main/docs/guide.ru.md)
 
-## <img src="https://raw.githubusercontent.com/korzhy/fastchat-client/main/images/feychat-mark.svg" width="32" height="32" alt=""> FeyChat
+## <img src="https://raw.githubusercontent.com/korzhy/fastchat-client/main/images/feychat-mark.svg" width="32" height="32" alt="" align="middle"> FeyChat
 
 Add a support chat to your website with one script. Visitors write on the site and you reply from the FeyChat dashboard or Telegram.
 
