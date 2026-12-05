@@ -2,7 +2,7 @@
 
 Preview, shortlist, and organize videos in folders on Windows.
 
-**[EN](https://korzhy.github.io/cliptrellis/?lang=en) · [RU](https://korzhy.github.io/cliptrellis/ru/)** · [Download for Windows](https://github.com/korzhy/VideoWall-Releases/releases/latest/download/VideoWall-Setup-x64-with-dotnet.exe)
+**[EN](https://korzhy.github.io/cliptrellis/?lang=en) · [RU](https://korzhy.github.io/cliptrellis/ru/)** · [Download for Windows](https://github.com/korzhy/cliptrellis/releases/latest/download/VideoWall-Setup-x64-with-dotnet.exe)
 
 ## <img src="https://raw.githubusercontent.com/korzhy/agentrelay/main/assets/agent-relay.png" width="32" height="32" alt="" align="middle"> Agent Relay
 
