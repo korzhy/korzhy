@@ -10,7 +10,7 @@ Delegate background tasks to Gemini from Codex or connect Codex and Antigravity 
 
 **[EN](https://korzhy.github.io/agentrelay/?lang=en) · [RU](https://korzhy.github.io/agentrelay/ru/)** · [Download for Windows](https://github.com/korzhy/agent-relay-downloads/releases/latest/download/AgentRelaySetup-x64.exe)
 
-## <img src="https://raw.githubusercontent.com/korzhy/fastchat-client/main/images/feychat-mark.svg" width="32" height="32" alt="" align="middle"> FeyChat
+## <img src="https://raw.githubusercontent.com/korzhy/fastchat-client/main/images/feychat-mark.svg" width="32" height="32" alt="" align="middle"> [FeyChat](https://feychat.online/)
 
 Add a support chat to your website and reply from FeyChat or Telegram.
 
